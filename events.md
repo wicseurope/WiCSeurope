@@ -71,6 +71,17 @@ title: "Events"
 
   <div class="event-card">
     <a class="event-link"
+       href="{{ '/pastevents-summary/ISB15.html' | relative_url }}">
+      <h2 class="event-title">
+        Embracing equity, diversity, and inclusion practices within bi/multilingualism science
+      </h2>
+      <p class="event-subtitle">WiCS+Europe at ISB15 · Panel discussion</p>
+      <p class="event-meta">San Sebastián, Spain · 10 June 2025</p>
+    </a>
+  </div>
+
+  <div class="event-card">
+    <a class="event-link"
        href="{{ '/pastevents-summary/gender-based-violence-academia.html' | relative_url }}">
       <h2 class="event-title">Addressing gender-based violence in academia</h2>
       <p class="event-subtitle">Online seminar</p>
