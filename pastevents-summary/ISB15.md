@@ -6,9 +6,9 @@ title: "WiCS+Europe at ISB 2025"
 <h1>WiCS+Europe at ISB 2025</h1>
 
 <p><strong>Event:</strong> WiCS+Europe at ISB 2025, San Sebastián, Spain</p>
-<p><strong>Date & Time:</strong> [Add date and time]</p>
+<p><strong>Date & Time:</strong> 10.06.25 </p>
 <p><strong>Context:</strong> International Symposium on Bilingualism (ISB 2025)</p>
-<p><strong>Location:</strong> [Add location]</p>
+<p><strong>Location:</strong> San Sebastian (Spain) </p>
 
 <h2>Embracing equity, diversity, and inclusion practices within bi/multilingualism science</h2>
 
