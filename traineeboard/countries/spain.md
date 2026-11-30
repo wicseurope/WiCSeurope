@@ -46,9 +46,9 @@ receiving financial support. Most programs follow an
 individual research model under the supervision of one
 or more academic advisors, though some include structured
 training components (e.g., methodology or ethics courses).
+<p>
+    <strong>Estimated duration:</strong> 3–4 years for a full-time PhD program.
 </p>
-<h2>Stimated duration</h2> 3-4 years is the most common duration for a full-time PhD program in Spain
-<hr>
 
 <!-- APPLICATIONS -->
 
