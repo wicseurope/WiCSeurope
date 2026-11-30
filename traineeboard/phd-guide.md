@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: PhD Application Guide across Europe
 ---
 
