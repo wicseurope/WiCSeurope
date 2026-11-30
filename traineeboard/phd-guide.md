@@ -38,11 +38,39 @@ the PhD application process.
 Select a country below to explore its PhD application guide.
 </p>
 
+
 <!-- COUNTRY GUIDES START -->
 
-<p><em>Country guides will be added shortly.</em></p>
+<div style="display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 20px 0;">
+
+    <a href="{{ '/traineeboard/countries/spain.html' | relative_url }}"
+       style="display: flex;
+              align-items: center;
+              justify-content: space-between;
+              border: 1px solid #dddddd;
+              border-radius: 8px;
+              padding: 18px;
+              text-decoration: none;">
+
+        <span>
+            <strong style="font-size: 1.2em;">🇪🇸 Spain</strong>
+            <br>
+            <small style="color: #777777;">
+                Last updated: 15 April 2025
+            </small>
+        </span>
+
+        <span>&rarr;</span>
+
+    </a>
+
+</div>
 
 <!-- COUNTRY GUIDES END -->
+
 
 <hr>
 
