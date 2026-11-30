@@ -36,9 +36,9 @@ a research career.
     of their academic careers.
     </p>
 
-    <a href="{{ '/traineeboard/phd-guide/' | relative_url }}">
-        <strong>Explore the guide &rarr;</strong>
-    </a>
+   <a href="{{ '/traineeboard/phd-guide.html' | relative_url }}">
+    <strong>Explore the guide &rarr;</strong>
+</a>
 
 </div>
 
