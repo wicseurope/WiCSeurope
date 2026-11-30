@@ -1,11 +1,9 @@
 ---
 layout: default
-title: "Traineeboard"
+title: "traineeboard"
 ---
 
-<h1>TraineeBoard</h1>
-
-    <title>TraineeBoard | WiCS+ Europe</title>
+    <title>Trainee Board | WiCS+ Europe</title>
 
     <style>
         .trainee-container {
