@@ -3,7 +3,7 @@ layout: default
 title: PhD Application Guide across Europe
 ---
 
-<a href="{{ '/traineeboard/' | relative_url }}">
+<a href="{{ '/traineeboard.html' | relative_url }}">
     &larr; Back to TraineeBoard
 </a>
 
