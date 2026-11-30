@@ -1,10 +1,10 @@
 
 ---
-layout: page
-title: Trainee Board
+layout: default
+title: "Trainee Board"
 ---
 
-<h2>Supporting the next generation of researchers</h2>
+<h1>WiCS+E Trainee Board </h1>
 
 <p>
 The WiCS+ Europe TraineeBoard aims to support students and
