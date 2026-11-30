@@ -1,8 +1,7 @@
 
 ---
 layout: page
-title: TraineeBoard
-permalink: /traineeboard/
+title: Trainee Board
 ---
 
 <h2>Supporting the next generation of researchers</h2>
