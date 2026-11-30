@@ -49,7 +49,7 @@ training components (e.g., methodology or ethics courses).
 <p>
     <strong>Estimated duration:</strong> 3–4 years for a full-time PhD program.
 </p>
-
+<hr>
 <!-- APPLICATIONS -->
 
 <h2 id="applications">PhD program applications in Spain</h2>
