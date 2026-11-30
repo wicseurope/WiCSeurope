@@ -185,7 +185,7 @@ Select a country below to explore its PhD application guide.
         <span class="country-name">Germany</span>
         <span class="country-date">Coming soon</span>
 
-    </div>
+    </a>
 
     <!-- ITALY -->
 
@@ -196,7 +196,7 @@ Select a country below to explore its PhD application guide.
         <span class="country-name">Italy</span>
         <span class="country-date">Coming soon</span>
 
-    </div>
+    </a>
 
     <!-- SPAIN -->
 
@@ -218,7 +218,7 @@ Select a country below to explore its PhD application guide.
         <span class="country-name">United Kingdom</span>
         <span class="country-date">Coming soon</span>
 
-    </div>
+    </a>
 
     <!-- ADD NEW COUNTRIES HERE -->
 
