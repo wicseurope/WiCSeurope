@@ -209,16 +209,16 @@ Select a country below to explore its PhD application guide.
 
     </a>
 
-    <!-- UNITED KINGDOM -->
+<!-- UNITED KINGDOM -->
 
-    <a class="country-button"
-         href="{{ '/traineeboard/countries/uk.html' | relative_url }}">
+<a class="country-button"
+   href="{{ '/traineeboard/countries/uk.html' | relative_url }}">
 
-        <span class="country-flag">🇬🇧</span>
-        <span class="country-name">United Kingdom</span>
-        <span class="country-date">Coming soon</span>
+    <span class="country-flag">🇬🇧</span>
+    <span class="country-name">United Kingdom</span>
+    <span class="country-date">Updated: 25 March 2025</span>
 
-    </a>
+</a>
 
     <!-- ADD NEW COUNTRIES HERE -->
 
